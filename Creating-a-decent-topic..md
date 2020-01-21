@@ -1,3 +1,5 @@
+# This is a Guide on how to create Topics.
+
 ## Step 1 - Adding your topic.
 Add your topic. The topic name will be the same as the command used to trigger it. 
 Example:
@@ -34,3 +36,12 @@ Example for topic `settings`:
 You can also make it embed an image in your topic. Be sure to scale the image appropriately.
 Example:
 > !setImage piracy https://en.wikipedia.org/wiki/Piracy#/media/File:British_sailors_boarding_an_Algerine_pirate_ship.jpg
+
+***
+
+## Example Images
+### How it looks in chat.
+![](https://i.imgur.com/SMeMfDB.png)
+
+### Topic Configuration
+![](https://i.imgur.com/GLdXmy6.png)
